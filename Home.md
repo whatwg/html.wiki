@@ -1,0 +1,21 @@
+# Custom Elements
+
+Custom elements is a feature that, until recently, was developed as monkeypatches onto various specifications. To help implementers have a consolidated view of how custom elements change the HTML Standard, we have a few resources.
+
+First we have this listing of affected sections:
+
+- [Elements in the DOM](https://html.spec.whatwg.org/multipage/dom.html#elements-in-the-dom):
+  - The `HTMLElement` constructor
+  - The definition of "element interface"
+- [Custom elements](https://html.spec.whatwg.org/multipage/scripting.html#custom-elements)
+- [`Window`](https://html.spec.whatwg.org/multipage/browsers.html#window) got a new `customElements` attribute
+- [Creating and inserting nodes: create an element for a token](https://html.spec.whatwg.org/multipage/syntax.html#create-an-element-for-the-token)
+- [The XHTML syntax](https://html.spec.whatwg.org/multipage/xhtml.html#parsing-xhtml-documents) now mentions that "creat an element for a token" must be used.
+
+Also, here is a listing of all relevant commits:
+
+- https://github.com/whatwg/html/commit/6e7eaa4bd2912965fd83766f99f984f249531f3a
+- https://github.com/whatwg/html/commit/785863622acc5cc9faf1ff392ae17786ee7b3b80
+- https://github.com/whatwg/html/commit/1d596a555d3c2f067ae643e447eaa88137b595ac
+
+You may also be interested in [similar information for changes to the DOM Standard](https://github.com/whatwg/dom/wiki#custom-elements).
