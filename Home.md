@@ -11,11 +11,17 @@ First we have this listing of affected sections:
 - [`Window`](https://html.spec.whatwg.org/multipage/browsers.html#window) got a new `customElements` attribute
 - [Creating and inserting nodes: create an element for a token](https://html.spec.whatwg.org/multipage/syntax.html#create-an-element-for-the-token)
 - [The XHTML syntax](https://html.spec.whatwg.org/multipage/xhtml.html#parsing-xhtml-documents) now mentions that "creat an element for a token" must be used.
+- Various places now use the "create an element" hook introduced to the DOM Standard for creating elements:
+  - [`document.title`](https://html.spec.whatwg.org/multipage/dom.html#document.title)
+  - table-created (todo: add link after build server gets fixed)
+  - insertRow() (ibid)
+  - insertCell() (ibid)
 
 Also, here is a listing of all relevant commits:
 
 - https://github.com/whatwg/html/commit/6e7eaa4bd2912965fd83766f99f984f249531f3a
 - https://github.com/whatwg/html/commit/785863622acc5cc9faf1ff392ae17786ee7b3b80
 - https://github.com/whatwg/html/commit/1d596a555d3c2f067ae643e447eaa88137b595ac
+- https://github.com/whatwg/html/commit/fc927e65ceab229209f116866a76b1c618b9a1d4
 
 You may also be interested in [similar information for changes to the DOM Standard](https://github.com/whatwg/dom/wiki#custom-elements).
