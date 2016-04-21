@@ -13,9 +13,9 @@ First we have this listing of affected sections:
 - [The XHTML syntax](https://html.spec.whatwg.org/multipage/xhtml.html#parsing-xhtml-documents) now mentions that "creat an element for a token" must be used.
 - Various places now use the "create an element" hook introduced to the DOM Standard for creating elements:
   - [`document.title`](https://html.spec.whatwg.org/multipage/dom.html#document.title)
-  - table-created (todo: add link after build server gets fixed)
-  - insertRow() (ibid)
-  - insertCell() (ibid)
+  - [table-created](https://html.spec.whatwg.org/multipage/tables.html#table-created)
+  - [`insertRow()`](https://html.spec.whatwg.org/multipage/tables.html#dom-table-insertrow)
+  - [`insertCell()`](https://html.spec.whatwg.org/multipage/tables.html#dom-tr-insertcell)
 
 Also, here is a listing of all relevant commits:
 
