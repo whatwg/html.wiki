@@ -33,5 +33,6 @@ Also, here is a listing of all relevant commits:
 - https://github.com/whatwg/html/commit/dee1771d9e3e0bd996521402988fba73372ee33e
 - https://github.com/whatwg/html/commit/c9d898386d7b79cf1c7e104b5768e393c924078f
 - https://github.com/whatwg/html/commit/a082daa4aa272f4eae77b67aa3116af482f03e5e
+- https://github.com/whatwg/html/commit/28f252fbf714e18209cc1b747f5ee130a50ec649
 
 You may also be interested in [similar information for changes to the DOM Standard](https://github.com/whatwg/dom/wiki#custom-elements).
