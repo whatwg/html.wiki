@@ -6,5 +6,5 @@ For more information, see the FAQ entry [what is the process for translating WHA
 
 ## 日本語
 
-- By @momdo: https://momdo.github.io/html/
-- By @@triple-underscore: https://triple-underscore.github.io/index.html#spec-list-html
+- By [@momdo](https://github.com/momdo): https://momdo.github.io/html/
+- By [@triple-underscore](https://github.com/triple-underscore/): https://triple-underscore.github.io/index.html#spec-list-html
