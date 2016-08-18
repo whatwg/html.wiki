@@ -1,8 +1,8 @@
 # Custom Elements
 
-Custom elements is a feature that, until recently, was developed as monkeypatches onto various specifications. To help implementers have a consolidated view of how custom elements change the HTML Standard, we have a few resources.
+Custom elements is a feature that, until recently, was developed as monkey patches onto various specifications. This page helps implementers get a consolidated view of how custom elements have changed the HTML Standard.
 
-First we have this listing of affected sections:
+These are the affected sections:
 
 - [Elements in the DOM](https://html.spec.whatwg.org/multipage/dom.html#elements-in-the-dom):
   - The `HTMLElement` constructor
