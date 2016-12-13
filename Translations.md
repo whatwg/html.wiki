@@ -8,3 +8,7 @@ For more information, see the FAQ entry [what is the process for translating WHA
 
 - By [@momdo](https://github.com/momdo): https://momdo.github.io/html/
 - By [@triple-underscore](https://github.com/triple-underscore/): https://triple-underscore.github.io/index.html#spec-list-html
+
+## 简体中文
+
+- By [@harttle](https://github.com/harttle): https://whatwg-cn.github.io/html/
