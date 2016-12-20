@@ -10,7 +10,7 @@ These are the affected sections:
 - [Custom elements](https://html.spec.whatwg.org/multipage/scripting.html#custom-elements)
 - [`Window`](https://html.spec.whatwg.org/multipage/browsers.html#window) got a new `customElements` attribute
 - [Creating and inserting nodes: create an element for a token](https://html.spec.whatwg.org/multipage/syntax.html#create-an-element-for-the-token)
-- [The XHTML syntax](https://html.spec.whatwg.org/multipage/xhtml.html#parsing-xhtml-documents) now mentions that "create an element for a token" must be used.
+- [The XML syntax](https://html.spec.whatwg.org/multipage/xhtml.html#parsing-xhtml-documents) now mentions that "create an element for a token" must be used.
 - Various places now use the "create an element" hook introduced to the DOM Standard for creating elements:
   - [`document.title`](https://html.spec.whatwg.org/multipage/dom.html#document.title)
   - [table-created](https://html.spec.whatwg.org/multipage/tables.html#table-created)
