@@ -2,7 +2,7 @@
 
 There are currently several translations of the HTML Standard.
 
-For more information, see the FAQ entry [what is the process for translating WHATWG standards?](https://wiki.whatwg.org/wiki/FAQ#What_is_the_process_for_translating_WHATWG_standards.3F)
+For more information, see the FAQ entry [what is the process for translating WHATWG standards?](https://whatwg.org/faq#translating)
 
 ## 日本語 (Japanese)
 
