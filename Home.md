@@ -1,3 +1,5 @@
+Warning: this is no longer kept up-to-date.
+
 # Custom Elements
 
 Custom elements is a feature that, until recently, was developed as monkey patches onto various specifications. This page helps implementers get a consolidated view of how custom elements have changed the HTML Standard.
@@ -23,4 +25,4 @@ These are the affected sections:
 
 All relevant commits can be found in [the list of pull requests tagged "topic: custom elements"](https://github.com/whatwg/html/pulls?q=is%3Apr+label%3A%22topic%3A+custom+elements%22).
 
-You may also be interested in [similar information for changes to the DOM Standard](https://github.com/whatwg/dom/wiki#custom-elements).
+You may also be interested in [similar information for changes to the DOM Standard](https://github.com/whatwg/dom/wiki).
