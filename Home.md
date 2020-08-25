@@ -1,12 +1,17 @@
 # `postMessage()` APIs
 
-- [MessagePort](https://html.spec.whatwg.org/#dom-messageport-postmessage): `postMessage(message, transfer)`
-- [Window](https://html.spec.whatwg.org/#dom-window-postmessage): `postMessage(message, targetOrigin, transfer)`
-- [BroadcastChannel](https://html.spec.whatwg.org/#dom-broadcastchannel-postmessage): `postMessage(message)`
-- [DedicatedWorkerGlobalScope](https://html.spec.whatwg.org/#dom-dedicatedworkerglobalscope-postmessage): `postMessage(message, transfer)`
-- [Worker](https://html.spec.whatwg.org/#dom-worker-postmessage): `postMessage(message, transfer)`
-- [Client](https://w3c.github.io/ServiceWorker/#dom-client-postmessage): `postMessage(message, transfer)`
-- [ServiceWorker](https://w3c.github.io/ServiceWorker/#dom-serviceworker-postmessage): `postMessage(message, transfer)`
+- HTML:
+  - [`MessagePort`](https://html.spec.whatwg.org/#dom-messageport-postmessage): `postMessage(message, transfer)`, `postMessage(message, { transfer })`
+  - [`Window`](https://html.spec.whatwg.org/#dom-window-postmessage): `postMessage(message, targetOrigin, transfer)`, `postMessage(message, { transfer, targetOrigin })`
+  - [`BroadcastChannel`](https://html.spec.whatwg.org/#dom-broadcastchannel-postmessage): `postMessage(message)`
+  - [`DedicatedWorkerGlobalScope`](https://html.spec.whatwg.org/#dom-dedicatedworkerglobalscope-postmessage): `postMessage(message, transfer)`, `postMessage(message, { transfer })`
+  - [`Worker`](https://html.spec.whatwg.org/#dom-worker-postmessage): `postMessage(message, transfer)`, `postMessage(message, { transfer })`
+- Service Workers:
+  - [`Client`](https://w3c.github.io/ServiceWorker/#client-postmessage): `postMessage(message, transfer)`, `postMessage(message, { transfer })`
+  - [`ServiceWorker`](https://w3c.github.io/ServiceWorker/#service-worker-postmessage): `postMessage(message, transfer)`, `postMessage(message, { transfer })`
+- Portals:
+  - [`HTMLPortalElement`](https://wicg.github.io/portals/#dom-htmlportalelement-postmessage): `postMessage(message, { transfer })`
+  - [`PortalHost`](https://wicg.github.io/portals/#dom-portalhost-postmessage): `postMessage(message, { transfer })`
 
 # Custom Elements
 
