@@ -78,7 +78,7 @@ These pros and cons have been collected via discussions with a number of active 
     <td>
       Many authors are likely to neglect specifying initial focus, even when the spec recommends it, and a default behavior of focusing the dialog would be unexpected for most/many users.
 
-      <P>Probably not really realistic to change such a basic user expectation and not receive blowback</P>
+      Probably not really realistic to change such a basic user expectation and not receive blowback
     </td>
   </tr>
   <tr>
