@@ -290,9 +290,3 @@ So far we have not thought of a way to give the desired result for both "Scrolla
 - Screen reader users are more likely to navigate with virtual buffer commands. (James Teh notes that NVDA users were very upset when NVDA tried to make focus mode the default inside a dialog). 
 - Dialogs on the web have links, where native dialogs rarely do.
 
-
-## TODOs
-Clean up pros/cons table to be more objective where appropriate, maybe provide a caveat up front
-Shore up AT behavior improvement section, working with AT vendors and ARIA WG. Develop a list of action items, as well as a list of consequences for ATs.
-
-
