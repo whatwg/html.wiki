@@ -75,15 +75,12 @@ These pros and cons have been collected via discussions with a number of active 
   </tr>
   <tr>
     <td>Don't have to deal with the case where focus lands in an awkward spot (subjective and situational), e.g., a link in the middle of a complex dialog, or after a large amount of explanatory text that precedes the first form control.</td>
-    <td>
-      Many authors are likely to neglect specifying initial focus, even when the spec recommends it, and a default behavior of focusing the dialog would be unexpected for most/many users.
-
-      Probably not really realistic to change such a basic user expectation and not receive blowback
-    </td>
+    <td>Many authors are likely to neglect specifying initial focus, even when the spec recommends it, and a default behavior of focusing the dialog would be unexpected for most/many users.
+      Probably not really realistic to change such a basic user expectation and not receive blowback</td>
   </tr>
   <tr>
     <td></td>
-    <td>Less convenient in some cases, e.g., when the first field of the dialog is a textfield.</td> </tr>
+    <td>Less convenient in some cases, e.g., when the first field of the dialog is a textfield.</td></tr>
 </table>
 
 
