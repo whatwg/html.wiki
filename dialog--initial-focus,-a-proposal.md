@@ -155,7 +155,7 @@ Especially for modal dialogs, which are a familiar pattern across all types of a
 
 An important part of user-facing dialog behavior is the placement of initial focus. The [dialog focusing steps] attempt to pick a good candidate for initial focus when a dialog is shown, but might not be a substitute for authors carefully thinking through the correct choice to match user expectations for a specific dialog. As such, authors should use the `autofocus` attribute on the descendant element of the dialog that the user will expect to immediately interact with after the dialog opens. If there is no such element, then authors should use the `autofocus` attribute on the `dialog` element itself. 
 
-**Discussion topic:** is this a reasonable rule for conformance checkers to implement? [See conversation in Google doc](https://docs.google.com/document/d/1cSRRzIXWckKjxjr9Ziimc3EQusOYbfQO2FiwhUzGHm8/edit?resourcekey=0-WiU6G9tGNzkxqfqc8oHxMw&disco=AAAASILiy10)
+**Discussion topic:** [Consider conformance guidance for authors to explicitly declare autofocus for dialog element](https://github.com/whatwg/html/issues/7709)
 
 
 ### EXAMPLE:
