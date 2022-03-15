@@ -106,16 +106,15 @@ The author can prevent initial focus for a non-modal dialog opened via `dialog.s
     - open question on / need for scrollable containers needing to be keyboard focusable with Webkit. e.g., iframes and `div tabindex=0` or `div style=overflow:scroll`.  These would need to be focusable by all browsers.
 1. Otherwise, focus the first tabbable descendant of the `<dialog>`. Importantly, this is based on tabbability, not focusability, aka `tabindex=-1` does not count (otherwise unexpected items would get focus, e.g., first radio button in a group, regardless of its checked state).
 To make #3 satisfactory, user scrollable elements should be in tab order. Firefox already does this. If Chrome and Webkit counted those in the first tabbable item algorithm that would mitigate Jamie's concern about the scrollable terms of service. Chrome and Webkit currently do not do this,which means a mouse is required to scroll user-scrollable regions unless the author remembers tabindex. [Chrome is looking at addressing this](https://bugs.chromium.org/p/chromium/issues/detail?id=1040141) (there were some problems with certain custom components and backwards compatibility — if it continues to be a problem we may need to specifically change iii to "first tabbable or focusable scrollable area" — hopefully we don't need this change).
-Because the algorithm chooses the first tabbable descendant of the dialog, if the `<dialog>` itself is tabbable (because it has `tabindex="0"` or is scrollable), it would not gain initial focus, but would still be in the tab order of the page. Note: it is recommended that the author does not make the `<dialog>` itself scrollable or give it `tabindex="0"`. 
+Because the algorithm chooses the first tabbable descendant of the dialog, if the `<dialog>` itself is tabbable (because it has `tabindex="0"` or is scrollable), it would not gain initial focus, but would still be in the tab order of the page. **Note:** it is recommended that the author does not make the `<dialog>` itself scrollable or give it `tabindex="0"`. 
 1. [Expose which elements are scrollable to ATs (HTML AAM)](https://github.com/w3c/html-aam/issues/358).
 
 
 ### Improving keyboard accessibility of non-modal dialogs
 
 #### TODO:
-- Consider tab trapping ([GitHub issue 2171](https://github.com/whatwg/html/issues/2171))
-- Consider pane switching keystrokes such as <kbd>F6</kbd> (or <kbd>Ctrl</kbd>+<kbd>F6</kbd> on macOS)
-- Consider dialog closing keystrokes such as <kbd>Escape</kbd>
+- Consider tab trapping but allowing keyboard navigation between dialog(s) and primary document via keystrokes such as <kbd>F6</kbd> (or <kbd>Ctrl</kbd>+<kbd>F6</kbd> on macOS)([GitHub issue 2171](https://github.com/whatwg/html/issues/2171))
+- Consider dialog closing keystrokes such as <kbd>Escape</kbd> - related [issue 5667 - consider allowing dialog to be dismissed via browser back button](https://github.com/whatwg/html/issues/5667)
 
 
 ### Improving AT Behavior
@@ -123,14 +122,14 @@ Because the algorithm chooses the first tabbable descendant of the dialog, if th
 To ensure that ATs provide good context when a dialog is opened, and a descendant receives focus:
 
 1. Provide a better description of a heuristic that ATs (specifically screen readers and magnifiers) should do to provide good context when dialog opens. For instance, there should be spec language to indicate that if the first focusable element is not the dialog itself, then AT could announce the content that precedes the element. A rough description of the heuristic is to read up to the initial focus. `aria-describedby`/`aria-description` on a `<dialog>`/role=`dialog` element should override this, allowing the author to manually specify the initial contextual announcement.
-    - When autofocus goes to a descendant, should the same algorithm be applied? The algorithm probably needs to avoid being too verbose in that case, e.g., avoid reading the contents of a listbox that comes between the start of the dialog and the focused element.
+    - When autofocus goes to a descendant, should the same algorithm be applied? The algorithm probably needs to avoid being too verbose in that case, e.g., avoid reading the contents of a `listbox` that comes between the start of the dialog and the focused element.
 1. Develop a manual test suite to test ATs against.
 1. Consult with ATs to improve behavior where there are gaps found via the test suite.
 1. Investigate whether special platform API events indicating that a dialog has opened is necessary/helpful for ATs. This is likely necessary to help at least with modeless dialog awareness. For IA2, there is already a ready-made event for this, `EVENT_SYSTEM_DIALOGSTART`. For browser/AT combinations that do not implement this, the experience in an unfocused non-modal dialog should gracefully degrade to be like any other dynamically inserted, unfocused content in a page.
 Ensure that ATs provide a reasonable announcement when the dialog is loaded at page start, e.g., a modeless cookie acceptance dialog.
 1. **TODO:** this area needs work. (Note that there are no AT requirements in ARIA specs) Because screen reader users will need a way to easily navigate back to non-modal dialog(s), open non-modal dialogs could potentially be added to landmark navigation features. We can run this idea by the ARIA working group, and if it is found to be a reasonable request, add some non-normative language, e.g., "Assistive technologies may enable users to quickly navigate to elements with role dialog." Also, as a normative requirement for UAs: user agents SHOULD expose elements with role dialog as navigational landmarks. User agents MAY enable users to quickly navigate to elements with role dialog."  (this text may belong in the ARIA spec under dialog in fact, and it probably only applies to non-modal dialogs, since for modal dialogs everything else in the page should be inert anyway).  Alternatively, AT could provide specific functionality to navigate to non-modal dialogs and not include them as landmarks. However, this would likely be best solved by UA deciding upon keyboard commands to cycle between the open non-modal dialog(s) and the primary web page.
-**Note:** this assumes dialogs do not automatically close when users navigate away; authors who wish to implement auto close behavior may instead use the <popup> element, if such element becomes standard, instead of `<dialog>`. Alternatively, the author may implement this behavior with their own scripting.
-1. **TODO:** is there any need to expose to ATs whether the dialog is modal or not? Currently browser just makes content outside of a modal dialog unavailable to AT.
+**Note:** this assumes dialogs do not automatically close when users navigate away; authors who wish to implement auto close behavior may instead use the `popup` attribute, if this feature becomes standard. Alternatively, the author may implement this behavior with their own scripting.
+1. Is there any need to expose to ATs whether the dialog is modal or not? Currently browser just makes content outside of a modal dialog unavailable to AT. [HTML AAM](https://github.com/w3c/html-aam/issues/377)
 
 
 
@@ -150,7 +149,7 @@ The `dialog` element represents a transitory part of an application, in the form
 
 Especially for modal dialogs, which are a familiar pattern across all types of applications, authors should work to ensure that dialogs in their web applications behave in a way that is familiar to users of non-web applications.
 
-**Discussion topc:** need more information concerning non-modal dialogs and how they may be represented on mobile web.
+**Discussion topic:** need more information concerning non-modal dialogs and how they may be represented on mobile web.
 
 [See conversation in Google doc](https://docs.google.com/document/d/1cSRRzIXWckKjxjr9Ziimc3EQusOYbfQO2FiwhUzGHm8/edit?resourcekey=0-WiU6G9tGNzkxqfqc8oHxMw&disco=AAAASILiy3A)
 
