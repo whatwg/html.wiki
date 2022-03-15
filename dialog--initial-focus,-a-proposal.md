@@ -149,10 +149,7 @@ The `dialog` element represents a transitory part of an application, in the form
 
 Especially for modal dialogs, which are a familiar pattern across all types of applications, authors should work to ensure that dialogs in their web applications behave in a way that is familiar to users of non-web applications.
 
-**Discussion topic:** need more information concerning non-modal dialogs and how they may be represented on mobile web.
-
-[See conversation in Google doc](https://docs.google.com/document/d/1cSRRzIXWckKjxjr9Ziimc3EQusOYbfQO2FiwhUzGHm8/edit?resourcekey=0-WiU6G9tGNzkxqfqc8oHxMw&disco=AAAASILiy3A)
-
+**Discussion topic:** need more information concerning non-modal (modeless) dialogs, expected behaviors for desktop and how they may be represented on mobile web. [GitHub issue 7707](https://github.com/whatwg/html/issues/7707)
 
 **NOTE:** As with all HTML elements, it is not conforming to use the `dialog` element when attempting to represent another type of control. For example, context menus, tooltips, and popup listboxes are not dialog boxes, so abusing the `dialog` element to implement these patterns is incorrect.
 
@@ -176,7 +173,7 @@ If the `autofocus` attribute was not present, the Product Number field would hav
 
 Even if the author wants to focus the Product Number field by default, they are best off explicitly specifying that by using autofocus on that input element. This makes the intent obvious to future readers of the code, and ensures the code stays robust in the face of future updates. (For example, if another developer added a close button, and positioned it in the DOM before the Product Number field).
 
-Another important aspect of user behavior is whether dialogs are scrollable or not. In some cases, overflow (and thus scrollability) cannot be avoided, e.g., when it is caused by the user's high text zoom settings. But in general, scrollable dialogs are not expected by users, and authors should attempt to avoid them. In particular, authors must not include large blocks of text directly in `dialog` elements, as this is likely to cause the `dialog` element itself to overflow. Instead, a scrollable container element should be used, inside the dialog, to contain this text. **discussion:** could there be an automated check to determine if the `dialog` element itself is scrollable?
+Another important aspect of user behavior is whether dialogs are scrollable or not. In some cases, overflow (and thus scrollability) cannot be avoided, e.g., when it is caused by the user's high text zoom settings. But in general, scrollable dialogs are not expected by users, and authors should attempt to avoid them. In particular, authors must not include large blocks of text directly in `dialog` elements, as this is likely to cause the `dialog` element itself to overflow. Instead, a scrollable container element should be used, inside the dialog, to contain this text. **Discussion topic:** [Consider conformance guidance for dialogs which contain large blocks of text](https://github.com/whatwg/html/issues/7708)
 
 
 ### EXAMPLE:
