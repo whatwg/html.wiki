@@ -23,8 +23,8 @@ This document has been authored and reviewed by community members who were initi
 ## Status of `<dialog>` implementations
 
 * Chrome/Edge Stable — implemented
-* Safari Technology Preview — implemented
-* Firefox Nightly — implemented
+* Safari 15.4 — implemented
+* Firefox 98 — implemented
 
 All of the above implementations set the initial focus to the first focusable descendant inside the dialog. This is implemented as a depth-first search of elements within the dialog subtree. The first element that is focusable receives the initial focus.
 
