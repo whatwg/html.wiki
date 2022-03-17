@@ -103,9 +103,11 @@ The author can prevent initial focus for a non-modal dialog opened via `dialog.s
     - "tab-focusable" would be an acceptable term from Webkit.
     - open question on / need for scrollable containers needing to be keyboard focusable with Webkit. e.g., iframes and `div tabindex=0` or `div style=overflow:scroll`.  These would need to be focusable by all browsers.  See [Initial focus placement for dialog element: terminology for first-focusable vs first-tabbable](https://github.com/whatwg/html/issues/7710)
 1. Otherwise, focus the first tabbable descendant of the `<dialog>`. Importantly, this is based on tabbability, not focusability, aka `tabindex=-1` does not count (otherwise unexpected items would get focus, e.g., first radio button in a group, regardless of its checked state).
-To make #3 satisfactory, user scrollable elements should be in tab order. Firefox already does this. If Chrome and Webkit counted those in the first tabbable item algorithm that would mitigate Jamie's concern about the scrollable terms of service. Chrome and Webkit currently do not do this,which means a mouse is required to scroll user-scrollable regions unless the author remembers tabindex. [Chrome is looking at addressing this](https://bugs.chromium.org/p/chromium/issues/detail?id=1040141) (there were some problems with certain custom components and backwards compatibility — if it continues to be a problem we may need to specifically change iii to "first tabbable or focusable scrollable area" — hopefully we don't need this change).
-Because the algorithm chooses the first tabbable descendant of the dialog, if the `<dialog>` itself is tabbable (because it has `tabindex="0"` or is scrollable), it would not gain initial focus, but would still be in the tab order of the page. **Note:** it is recommended that the author does not make the `<dialog>` itself scrollable or give it `tabindex="0"`. 
-1. [Expose which elements are scrollable to ATs (HTML AAM)](https://github.com/w3c/html-aam/issues/358).
+      * To make #4 satisfactory:
+        * User scrollable elements should be in tab order. Firefox already does this. If Chrome and Webkit counted those in the first tabbable item algorithm that would mitigate Jamie's concern about the scrollable terms of service. Chrome and Webkit currently do not do this, which means a mouse is required to scroll user-scrollable regions unless the author remembers tabindex. [Chrome is looking at addressing this](https://bugs.chromium.org/p/chromium/issues/detail?id=1040141) (there were some problems with certain custom components and backwards compatibility — if it continues to be a problem we may need to specifically change iii to "first tabbable or focusable scrollable area" — hopefully we don't need this change).
+        * [Expose which elements are scrollable to ATs (HTML AAM)](https://github.com/w3c/html-aam/issues/358).
+      * Because the algorithm chooses the first tabbable descendant of the dialog, if the `<dialog>` itself is tabbable (because it has `tabindex="0"` or is scrollable), it would not gain initial focus, but would still be in the tab order of the page. **Note:** it is recommended that the author does not make the `<dialog>` itself scrollable or give it `tabindex="0"`. 
+
 
 
 ### Improving keyboard accessibility of non-modal dialogs
@@ -161,7 +163,7 @@ An important part of user-facing dialog behavior is the placement of initial foc
 In the following example, a dialog is used for editing the details of a product in an inventory management web application.
 
 ```html
-`<dialog>`
+<dialog>
   <label>Product Number <input type="text" readonly></label>
   <label>Product Name <input type="text" autofocus></label>
 </dialog>
@@ -197,7 +199,7 @@ Note how the dialog focusing steps would have picked the scrollable div element 
 
 In contrast, if the p elements expressing the terms of service did not have such a wrapper div element, then the dialog itself would become scrollable, violating the above conformance requirements. Furthermore, in the absence of any autofocus attribute, such a non-conformant markup pattern would have tripped up the dialog focusing steps' default behavior, and caused focus to jump to the Agree button, which is a bad user experience.
 
-**TODO:** discuss modeless dialogs, both with and without preventInitialFocus.
+**TODO:** discuss modeless dialogs, both with and without `preventInitialFocus`.
 
 
 
