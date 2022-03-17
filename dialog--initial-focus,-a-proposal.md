@@ -31,9 +31,7 @@ All of the above implementations set the initial focus to the first focusable de
 
 ## Problem Statement
 
-First, there are legitimate concerns raised by community members regarding all proposed approaches. The specific concerns are described in the next several sections.
-
-Second, the lack of consensus on initial focus is preventing Firefox from shipping their implementation, thus holding back `<dialog>` as a useful standard that developers can rely on.
+There are legitimate concerns raised by community members regarding all proposed approaches. The specific concerns are described in the next several sections.
 
 Although there is no perfect solution for an automatic initial focus, this document attempts to find a satisfactory resolution that addresses key concerns raised.
 
