@@ -12,3 +12,4 @@ For more information, see the FAQ entry [what is the process for translating WHA
 ## 简体中文 (Simplified Chinese)
 
 - By [@harttle](https://github.com/harttle): https://whatwg-cn.github.io/html/
+- By [@JinDX](https://github.com/JinDX): https://htmlspecs.com/
