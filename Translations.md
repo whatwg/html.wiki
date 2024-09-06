@@ -15,6 +15,6 @@ For more information, see the FAQ entry [what is the process for translating WHA
 - By [@harttle](https://github.com/harttle): https://whatwg-cn.github.io/html/
 - By [@JinDX](https://github.com/JinDX): https://htmlspecs.com/
 
-## 한국인 (Korean)
+## 한국어 (Korean)
 
 - By [@JinDX](https://github.com/JinDX): https://ko.htmlspecs.com/
